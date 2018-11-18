@@ -24,7 +24,7 @@ In the next section, we explain how to setup Pocketsphinx for casual users. Howe
 * From the [subversion repository](https://sourceforge.net/p/cmusphinx/code/HEAD/tree/trunk/)
 * From the [git repository](/cmusphinx/)
 
-The best way depends on the tool and the need. As of November 2018, the most commonly used tools are most up to date in  [github](/cmusphinx/).
+The best way depends on the tool and the need. As of November 2018, the commonly used tools are most up to date in  [github](/cmusphinx/).
 
 # Basic installation
 
