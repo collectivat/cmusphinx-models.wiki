@@ -1,5 +1,5 @@
-* [Home](https://github.com/collectivat/cmusphinx-models/wiki)
+* [Home](/collectivat/cmusphinx-models/wiki)
 * English
-  * [Installation](https://github.com/collectivat/cmusphinx-models/wiki/Installation)
+  * [Installation](/collectivat/cmusphinx-models/wiki/Installation)
 * Català
-  * [Instal·lació](https://github.com/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
+  * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
