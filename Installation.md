@@ -39,7 +39,7 @@ You can install `pocketsphinx` using brew
 brew install cmu-sphinx
 ```
 
-# Downloading the necessary resources
+# Additional resources
 ## Models and dictionary
 `pocketsphinx` can not decode by itself, it needs language dependent resources. Namely:
 
@@ -69,7 +69,7 @@ To start testing the speech recognition capabilities, it is possible to download
 >
 > Each acoustic model is trained for a given audio sampling. The most common values are 16kHz and 8kHz. When decoding speech recordings, make sure the file sampling is consistent with what the acoustic model is trained for.
 
-# Example commands from the command line
+# Examples
 Now we can test the `pocketsphinx` installation. To test using a file:
 
 ```
