@@ -51,25 +51,17 @@ Practically the language model and the lexicon are both single files, whereas th
 
 Each language should have at least the three resources. The case for Spanish is as follows
 
----
-**NOTE**
-
-For debian base systems, the english models can be downloaded by 
-```
-sudo apt-get install pocketsphinx-en-us
-```
-
----
+>**NOTE**
+>
+>For debian base systems, the english models can be downloaded by 
+>```sudo apt-get install pocketsphinx-en-us```
 
 ## Transcribed audio files
 To start testing the speech recognition capabilities, it is possible to download speech files for a given language from the Voxforge website. Following the above example the Spanish speech files can be found [here](http://www.voxforge.org/es/downloads) and specifically [here](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
 
----
-**NOTE**
-
-Each acoustic model is trained for a given audio sampling. The most common values are 16kHz and 8kHz. When decoding speech recordings, make sure the file sampling is consistent with what the acoustic model is trained for.
-
----
+> **NOTE**
+>
+> Each acoustic model is trained for a given audio sampling. The most common values are 16kHz and 8kHz. When decoding speech recordings, make sure the file sampling is consistent with what the acoustic model is trained for.
 
 # Example commands from the command line
 Now we can test the `pocketsphinx` installation. To test using a file:
