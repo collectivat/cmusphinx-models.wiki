@@ -77,5 +77,6 @@ pocketsphinx_continuous -hmm  <acoustic_model_path> -lm <language_model_file> -d
 
 Or simply for the Catalan case:
 ```
-pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronounciation-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronounciation-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav 2>/dev/null
 ```
+The last part `2>/dev/null` is to hide the progress log messages.
