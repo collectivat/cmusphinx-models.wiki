@@ -4,7 +4,7 @@ You can find this information in multiple languages. You can see in the table ho
 
 | Language | Content |
 | -------- | ------- |
-| English | 1% |
-| Catalan | 0% |
+| English | 35% |
+| Catalan | 25% |
 | Spanish | 0% |
 
