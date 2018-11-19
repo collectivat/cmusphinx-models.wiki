@@ -10,7 +10,7 @@ The instructions in this page are currently tested for Ubuntu 16.04 and Mac OS 1
 The CMUSphinx project consists of multiple tools. They have different uses and applications. These tools are, as listed in their website:
 
 * `pocketsphinx` — lightweight recognizer library written in C.
-* `sphinxbase` — support library required by Pocketsphinx
+* `sphinxbase` — support library required by `pocketsphinx` and `sphinxtrain`
 * `sphinx4` — adjustable, modifiable recognizer written in Java
 * `sphinxtrain` — acoustic model training tools
 
