@@ -1,33 +1,33 @@
-Aquí trobareu instruccions bàsiques per instal·lar eines CMUSphinx. Encara que ens superposem en certa manera amb el tutorial [oficial](https://cmusphinx.github.io/wiki/tutorial/) de l'equip de CMUSphinx, el nostre objectiu no és duplicar el contingut sinó expandir determinades tasques i conceptes bàsics. Per obtenir la informació fonamental, consideri [la seva pàgina](https://cmusphinx.github.io), les darreres publicacions ([ref1], [ref2]) i el seu [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/) si us plau,
+Aquí trobareu instruccions bàsiques per instal·lar eines CMUSphinx. Encara que ens superposem en certa manera amb el tutorial [oficial](https://cmusphinx.github.io/wiki/tutorial/) de l'equip de CMUSphinx, el nostre objectiu no és duplicar el contingut sinó expandir determinades tasques i conceptes bàsics. Per obtenir la informació fonamental si us plau referiu a [la seva pàgina](https://cmusphinx.github.io), les darreres publicacions ([ref1], [ref2]) i el seu [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/).
 
 [ref1]: Paper1
 [ref2]: Paper2
 
 # Requisits
-Les instruccions d'aquesta pàgina estan provades actualment per a Ubuntu 16.04 i Mac OS 14.
+Les instruccions d'aquesta pàgina estan comprovades per a Ubuntu 16.04 i Mac OS 14.
 
 # Les Eines
-El projecte CMUSphinx consisteix múltiples eines. Tenen diferents usos i aplicacions. La llista de les eines són, tal com es fa a la seva pàgina web:
+El projecte CMUSphinx consta de múltiples eines, que tenen diferents usos i aplicacions. Aquestes eines, tal com llistades a la seva pàgina web, són:
 
-* `pocketsphinx` - biblioteca de reconeixement lleuger escrit en C.
+* `pocketsphinx` - biblioteca de reconeixement lleuger escrita en C.
 * `sphinxbase` - biblioteca de suport requerida per `pocketsphinx` i `sphinxtrain`
-* `sphinx4` - biblioteca de reconeixement personalitzable i modificable escrit en Java
+* `sphinx4` - biblioteca de reconeixement personalitzable i modificable escrita en Java
 * `sphinxtrain` - eines d'entrenament dels models acústics
 
-En aquest wiki, parlarem sobre els passos de la instal·lació de tots, excepte el `sphinx4`.
+En aquest wiki, parlarem sobre els passos de la instal·lació de totes, excepte el `sphinx4`.
 
-L'eina necessària per a les tasques de reconeixement simples és el `pocketsphinx`. Està empaquetada i fàcil de configurar per a múltiples sistemes operatius. Per al desenvolupament i l'ús avançat hauràs de descarregar i compilar el `sphinxbase`. Si voleu fer el desenvolupament a Java, `sphinx4`; i finalment per formar models acústics necessitaràs `sphinxtrain`.
+L'eina necessària per a les tasques senzilles de reconeixement és el `pocketsphinx`. Està empaquetada i fàcil de configurar per a múltiples sistemes operatius. Per al desenvolupament i ús avançat haureu de descarregar i compilar `sphinxbase`. Si voleu fer el desenvolupament en Java, `sphinx4`; i finalment per formar models acústics necessitareu `sphinxtrain`.
 
-A la secció següent, us expliquem com configurar `pocketsphinx` per a usuaris ocasionals. No obstant això, per als desenvolupadors, hi ha diverses maneres de descarregar aquestes eines:
+En la següent secció, us expliquem com configurar `pocketsphinx` per a usuaris ocasionals. Però per als desenvolupadors, hi ha diverses maneres de descarregar aquestes eines:
 
-* Des de la pàgina de baixades de CMUSphinx de sourceforge
+* Des de la pàgina sourceforge de CMUSphinx
 * Des del [repositori de subversió](https://sourceforge.net/p/cmusphinx/code/HEAD/tree/trunk/)
 * Des del [repositori git](/cmusphinx/)
 
-La millor manera depèn de l'eina i la necessitat. A partir de novembre de 2018, les eines més utilitzades estan actualitzades a [github](/cmusphinx/).
+La millor manera depèn de l'eina i la necessitat. Des del novembre de 2018, les eines més utilitzades estan actualitzades en [github](/cmusphinx/).
 
 # Instal·lació bàsica
-Per començar a descodificar la parla directament des del micròfon o des d'un fitxer, la primera eina per descarregar és `pocketsphinx`.
+Per començar a descodificar la parla directament des del micròfon o des d'un fitxer, el primer a descarregar és `pocketsphinx`.
 ## Sistemes de Debian
 Per als sistemes basats en Debian, podeu instal·lar-lo simplement utilitzant el gestor de paquets `apt`.
 ```
@@ -42,36 +42,36 @@ brew install cmu-sphinx
 
 # Recursos addicionals
 ## Models i diccionari
-`pocketsphinx` no pot descodificar per si sol, necessita recursos dependents de l'idioma. És a dir:
+`pocketsphinx` no pot descodificar per si sol, necessita recursos dependents d'idioma. És a dir:
 
 * Model acústic
-* Model de llengua
+* Model d'idioma
 * Lèxic fonètic (diccionari)
 
-Pràcticament el model d'idioma i el lèxic són fitxers solts, mentre que el model acústic consta de diversos fitxers; En general, tots els recursos es distribueixen conjuntament. CMUSphinx sourceforge [pàgina de descàrregues](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) ja té alguns idiomes disponibles.
+Pràcticament el model d'idioma i el lèxic són un fitxer cada un, mentre que el model acústic consta de diversos fitxers. En general, tots els recursos es distribueixen conjuntament. La [pàgina de descàrregues](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) de CMUSphinx sourceforge ja té alguns idiomes disponibles.
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads.png)
 
-Cada idioma ha de tenir almenys els tres recursos. El cas per a castellà és el següent
+Cada idioma ha de tenir com a mínim els tres recursos. El cas del castellà és el següent:
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads_es.png)
 
 > **NOTA**
 >
-> Per als sistemes de base de Debian, es poden descarregar els models en anglès
+> Per als sistemes de base de Debian, els models en anglès es poden descarregar 
 > ```sudo apt-get install pocket-files-en-us```
 
 ## Arxius d'àudio transcrits
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/voxforge01.png)
 
-Per començar a provar les capacitats de reconeixement de veu, és possible descarregar fitxers de veu per a un idioma determinat des del lloc web de Voxforge. Seguint l'exemple anterior, es poden trobar els fitxers de parla castellans [aquí](http://www.voxforge.org/es/downloads) i específicament [aquí](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
+Per començar a provar les capacitats de reconeixement de veu, és possible descarregar fitxers de veu en un idioma determinat des de la pàgina web de Voxforge. Seguint l'exemple anterior, els fitxers de parla en castellà es poden trobar [aquí](http://www.voxforge.org/es/downloads) i específicament [aquí](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
 
 > **NOTA**
 >
-> Cada model acústic està format per a un mostreig d'àudio determinat. Els valors més comuns són 16kHz i 8kHz. Quan descodifiqueu els enregistraments de veu, assegureu-vos que el mostreig de fitxers sigui coherent amb el model del model acústic.
+> Cada model acústic està format per un mostreig d'àudio determinat. Els valors més habituals són 16kHz i 8kHz. Quan descodifiqueu els enregistraments de veu, assegureu-vos de que el mostreig de fitxers és coherent amb el que el model acústic s'ha entrenat.
 
 # Exemples
-Ara podem provar la instal·lació `pocketsphinx`. Per provar amb un fitxer:
+Ara podem comprovar la instal·lació `pocketsphinx`. Amb un fitxer:
 
 ```
 pocketsphinx_continuous-hmm <acoustic_model_path> -lm <language_model_file> -dict <dictionary_file> -infile <wave_file>
