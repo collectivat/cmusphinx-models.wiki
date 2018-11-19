@@ -9,10 +9,10 @@ The instructions in this page is currently tested for Ubuntu 16.04 and Mac OS 14
 # Tools primer
 The CMUSphinx project consists of multiple tools. They have different uses and applications. The list of the tools are, as is in their website:
 
-* Pocketsphinx — lightweight recognizer library written in C.
-* Sphinxbase — support library required by Pocketsphinx
-* Sphinx4 — adjustable, modifiable recognizer written in Java
-* Sphinxtrain — acoustic model training tools
+* `pocketsphinx` — lightweight recognizer library written in C.
+* `sphinxbase` — support library required by Pocketsphinx
+* `sphinx4` — adjustable, modifiable recognizer written in Java
+* `sphinxtrain` — acoustic model training tools
 
 In this wiki we will discuss the installation steps of all except the Sphinx4.
 
@@ -27,7 +27,58 @@ In the next section, we explain how to setup Pocketsphinx for casual users. Howe
 The best way depends on the tool and the need. As of November 2018, the commonly used tools are most up to date in  [github](/cmusphinx/).
 
 # Basic installation
+In order to start decoding speech either directly from your microphone or from files, the first tool to download is `pocketsphinx`.
+## Debian systems
+For debian based systems, you can install it simply using the `apt` package manager.
+```
+sudo apt-get install pocketsphinx
+```
+## Mac OS
+You can install `pocketsphinx` using brew
+```
+brew install cmu-sphinx
+```
 
 # Downloading the necessary resources
+## Models and dictionary
+`pocketsphinx` can not decode by itself, it needs language dependent resources. Namely:
+
+* Acoustic model
+* Language model
+* Phonetic lexicon (dictionary)
+
+Practically the language model and the lexicon are both single files, whereas the acoustic model consists of multiple files; usually all the resources are distributed together. CMUSphinx sourceforge [downloads page](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) already has some languages available. 
+
+Each language should have at least the three resources. The case for Spanish is as follows
+
+---
+**NOTE**
+
+For debian base systems, the english models can be downloaded by 
+```
+sudo apt-get install pocketsphinx-en-us
+```
+
+---
+
+## Transcribed audio files
+To start testing the speech recognition capabilities, it is possible to download speech files for a given language from the Voxforge website. Following the above example the Spanish speech files can be found [here](http://www.voxforge.org/es/downloads) and specifically [here](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
+
+---
+**NOTE**
+
+Each acoustic model is trained for a given audio sampling. The most common values are 16kHz and 8kHz. When decoding speech recordings, make sure the file sampling is consistent with what the acoustic model is trained for.
+
+---
 
 # Example commands from the command line
+Now we can test the `pocketsphinx` installation. To test using a file:
+
+```
+pocketsphinx_continuous -hmm  <acoustic_model_path> -lm <language_model_file> -dict <dictionary_file> -infile <wave_file>
+```
+
+Or simply for the Catalan case:
+```
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronounciation-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav
+```
