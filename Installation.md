@@ -49,7 +49,11 @@ brew install cmu-sphinx
 
 Practically the language model and the lexicon are both single files, whereas the acoustic model consists of multiple files; usually all the resources are distributed together. CMUSphinx sourceforge [downloads page](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) already has some languages available. 
 
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads.png)
+
 Each language should have at least the three resources. The case for Spanish is as follows
+
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads_es.png)
 
 >**NOTE**
 >
@@ -57,8 +61,10 @@ Each language should have at least the three resources. The case for Spanish is 
 >```sudo apt-get install pocketsphinx-en-us```
 
 ## Transcribed audio files
-To start testing the speech recognition capabilities, it is possible to download speech files for a given language from the Voxforge website. Following the above example the Spanish speech files can be found [here](http://www.voxforge.org/es/downloads) and specifically [here](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/voxforge01.png)
 
+To start testing the speech recognition capabilities, it is possible to download speech files for a given language from the Voxforge website. Following the above example the Spanish speech files can be found [here](http://www.voxforge.org/es/downloads) and specifically [here](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
+## 
 > **NOTE**
 >
 > Each acoustic model is trained for a given audio sampling. The most common values are 16kHz and 8kHz. When decoding speech recordings, make sure the file sampling is consistent with what the acoustic model is trained for.
