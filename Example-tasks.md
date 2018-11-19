@@ -47,3 +47,7 @@ This time `pocketsphinx` just returned _no_. The problem is not in the models or
 ERROR: "kws_search.c", line 528: Word 's'esverin' in phrase 's'esverin' is missing in the dictionary
 ```
 it is because the file `ca-es/pronounciation-dictionary.dict` is missing the word _s'esverin_. In order to do this search we need to add it, using the phonemes defined in the model. You can find the list here.
+
+Now add the word _s'esverin_ with its phonetic representation to the dictionary file and try the command again. You should end up with both _no_ and _s'esverin_ as an output. 
+
+If you were able to successfully execute this task, congratulations, you learned basics for building a voice activation front-end.
