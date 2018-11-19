@@ -36,9 +36,9 @@ sudo apt-get install pocketsphinx
 
 ## Mac OS
 Podeu instal·lar `pocketsphinx` usant brew
-`` `
+```
 brew install cmu-sphinx
-`` `
+```
 
 # Recursos addicionals
 ## Models i diccionari
@@ -56,17 +56,17 @@ Cada idioma ha de tenir almenys els tres recursos. El cas per a castellà és el
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads_es.png)
 
-> ** NOTA **
+> **NOTA**
 >
 > Per als sistemes de base de Debian, es poden descarregar els models en anglès
-> `` `sudo apt-get install pocket-files-en-us```
+> ```sudo apt-get install pocket-files-en-us```
 
 ## Arxius d'àudio transcrits
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/voxforge01.png)
 
 Per començar a provar les capacitats de reconeixement de veu, és possible descarregar fitxers de veu per a un idioma determinat des del lloc web de Voxforge. Seguint l'exemple anterior, es poden trobar els fitxers de parla castellans [aquí](http://www.voxforge.org/es/downloads) i específicament [aquí](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
 
-> ** NOTA **
+> **NOTA**
 >
 > Cada model acústic està format per a un mostreig d'àudio determinat. Els valors més comuns són 16kHz i 8kHz. Quan descodifiqueu els enregistraments de veu, assegureu-vos que el mostreig de fitxers sigui coherent amb el model del model acústic.
 
@@ -77,7 +77,7 @@ Ara podem provar la instal·lació `pocketsphinx`. Per provar amb un fitxer:
 pocketsphinx_continuous-hmm <acoustic_model_path> -lm <language_model_file> -dict <dictionary_file> -infile <wave_file>
 ```
 
-O simplement per al cas català:
+O simplement pel català:
 ```
 pocketsphinx_continuous -hmm ca-es/acoustic-model / -lm ca-es/language-model.lm.bin -dict ca-es/pronunció-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav
 ```
