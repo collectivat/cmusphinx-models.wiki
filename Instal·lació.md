@@ -48,7 +48,9 @@ brew install cmu-sphinx
 * Model d'idioma
 * Lèxic fonètic (diccionari)
 
-Pràcticament el model d'idioma i el lèxic són un fitxer cada un, mentre que el model acústic consta de diversos fitxers. En general, tots els recursos es distribueixen conjuntament. La [pàgina de descàrregues](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) de CMUSphinx sourceforge ja té alguns idiomes disponibles.
+Pràcticament el model d'idioma i el lèxic són un fitxer cada un, mentre que el model acústic consta de diversos fitxers. En general, tots els recursos es distribueixen conjuntament. 
+
+Podeu descarregar els fitxers per al català [aquí](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK). A més, la [pàgina de descàrregues](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) de CMUSphinx sourceforge ja té alguns idiomes disponibles.
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads.png)
 
