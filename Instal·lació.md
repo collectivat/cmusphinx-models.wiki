@@ -81,5 +81,5 @@ pocketsphinx_continuous-hmm <acoustic_model_path> -lm <language_model_file> -dic
 
 O simplement pel català:
 ```
-pocketsphinx_continuous -hmm ca-es/acoustic-model / -lm ca-es/language-model.lm.bin -dict ca-es/pronunció-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav
+pocketsphinx_continuous -hmm ca-es/acoustic-model / -lm ca-es/language-model.lm.bin -dict ca-es/pronunció-dictionary.dict -infile scripts/test_wavs/test_ca-es.wav 2>/dev/null
 ```
