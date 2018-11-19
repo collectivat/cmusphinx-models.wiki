@@ -1,7 +1,4 @@
-Here you will find basic instructions to install CMUSphinx tools. Although we overlap in some respect with the [offical tutorial](https://cmusphinx.github.io/wiki/tutorial/) from CMUSphinx team, our aim is not to duplicate content but to expand on certain basic tasks and concepts. For fundamental information please refer to [their page](https://cmusphinx.github.io), latest publications ([ref1], [ref2]) and their [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/).
-
-[ref1]: Paper1
-[ref2]: Paper2
+Here you will find basic instructions to install CMUSphinx tools. Although we overlap in some respect with the [offical tutorial](https://cmusphinx.github.io/wiki/tutorial/) from CMUSphinx team, our aim is not to duplicate content but to expand on certain basic tasks and concepts. For fundamental information please refer to [their page](https://cmusphinx.github.io), relevant publications ([Lamere et al 2003](http://mlsp.cs.cmu.edu/people/rsingh/papers_old/icassp03-sphinx4_2.pdf), [Huggins-Daines et al. 2006](https://www.cs.cmu.edu/~awb/papers/ICASSP2006/0100185.pdf)) and their [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/).
 
 # Requirements
 The instructions in this page are currently tested for Ubuntu 16.04 and Mac OS 14. 
