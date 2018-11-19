@@ -29,3 +29,21 @@ Using the command
 ```
 pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict ca-es/pronounciation-dictionary.dict -infile wavs/vallet/0055826ff62602db7b94_48.300_54.620.wav 2>/dev/null
 ```
+
+# Keyword lists and pronunciation dictionary
+`pocketsphinx` can look for more than one keyword phrases at once using a _keyword list_ file. To create one simply open your favorite text editor and write the words that you want to be searched each at a separate line.
+
+In this example we want to look for both the word _no_ and _s'esverin_. To generate the kws file we can simply use the `printf` tool, if you have it:
+```
+printf "no\ns'esverin" > vallet.kws
+```
+
+and input this file to `pocketsphinx_continous` using the `-kws` option
+```
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile 6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
+```
+This time `pocketsphinx` just returned _no_. The problem is not in the models or the tool, but is explained in the error. If you execute the same command but without the `2>/dev/null` in the end you will see the ERROR:
+```
+ERROR: "kws_search.c", line 528: Word 's'esverin' in phrase 's'esverin' is missing in the dictionary
+```
+it is because the file `ca-es/pronounciation-dictionary.dict` is missing the word _s'esverin_. In order to do this search we need to add it, using the phonemes defined in the model. You can find the list here.
