@@ -16,9 +16,9 @@ The CMUSphinx project consists of multiple tools. They have different uses and a
 
 In this wiki we will discuss the installation steps of all except the Sphinx4.
 
-For simple recognition tasks, Pocketsphinx is the tool you need, it is packaged and easy to setup for multiple operating systems. For development and advanced use you will need to download and compile Sphinxbase. If you want to do development in Java, Sphinx4; and finally for training acoustic models you will need Sphinxtrain. 
+For simple recognition tasks, `pocketsphinx` is the tool you need, it is packaged and easy to setup for multiple operating systems. For development and advanced use you will need to download and compile `sphinxbase`. If you want to do development in Java, `sphinx4`; and finally for training acoustic models you will need `sphinxtrain`. 
 
-In the next section, we explain how to setup Pocketsphinx for casual users. However for the developers there are multiple ways of downloading these tools:
+In the next section, we explain how to setup `pocketsphinx` for casual users. However for the developers there are multiple ways of downloading these tools:
 
 * From sourceforge CMUSphinx downloads page
 * From the [subversion repository](https://sourceforge.net/p/cmusphinx/code/HEAD/tree/trunk/)
