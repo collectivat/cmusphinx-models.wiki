@@ -5,6 +5,7 @@ Welcome to the cmusphinx-models wiki! Here you can find the installation details
 * [Home](/collectivat/cmusphinx-models/wiki)
 * English
   * [Installation](/collectivat/cmusphinx-models/wiki/Installation)
+  * [Example tasks](/collectivat/cmusphinx-models/wiki/Example-tasks)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
 
@@ -14,7 +15,7 @@ You can see in the table how complete the wiki is for each language:
 
 | Language | Content |
 | -------- | ------- |
-| English | 35% |
+| English | 55% |
 | Catalan | 35% |
 | Spanish | 0% |
 
