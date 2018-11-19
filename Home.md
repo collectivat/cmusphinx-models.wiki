@@ -15,6 +15,6 @@ You can see in the table how complete the wiki is for each language:
 | Language | Content |
 | -------- | ------- |
 | English | 35% |
-| Catalan | 25% |
+| Catalan | 35% |
 | Spanish | 0% |
 
