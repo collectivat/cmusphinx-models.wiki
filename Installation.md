@@ -44,7 +44,9 @@ brew install cmu-sphinx
 * Language model
 * Phonetic lexicon (dictionary)
 
-Practically the language model and the lexicon are both single files, whereas the acoustic model consists of multiple files; usually all the resources are distributed together. CMUSphinx sourceforge [downloads page](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) already has some languages available. 
+Practically the language model and the lexicon are both single files, whereas the acoustic model consists of multiple files; usually all the resources are distributed together. 
+
+You can download our Catalan models from [here](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK). Also the CMUSphinx sourceforge [downloads page](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) already has some languages available. 
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads.png)
 
