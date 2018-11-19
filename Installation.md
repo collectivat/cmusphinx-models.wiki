@@ -1,13 +1,13 @@
-Here you will find basic instructions to install CMUSphinx tools. Although we overlap in some respect with the [offical tutorial](https://cmusphinx.github.io/wiki/tutorial/) from CMUSphinx team, our aim is not to duplicate content but to expand on certain basic tasks and concepts. For fundamental information please consider [their page](https://cmusphinx.github.io), latest publications ([ref1], [ref2]) and their [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/).
+Here you will find basic instructions to install CMUSphinx tools. Although we overlap in some respect with the [offical tutorial](https://cmusphinx.github.io/wiki/tutorial/) from CMUSphinx team, our aim is not to duplicate content but to expand on certain basic tasks and concepts. For fundamental information please refer to [their page](https://cmusphinx.github.io), latest publications ([ref1], [ref2]) and their [sourceforge forum](https://sourceforge.net/p/cmusphinx/discussion/).
 
 [ref1]: Paper1
 [ref2]: Paper2
 
 # Requirements
-The instructions in this page is currently tested for Ubuntu 16.04 and Mac OS 14. 
+The instructions in this page are currently tested for Ubuntu 16.04 and Mac OS 14. 
 
 # Tools primer
-The CMUSphinx project consists of multiple tools. They have different uses and applications. The list of the tools are, as is in their website:
+The CMUSphinx project consists of multiple tools. They have different uses and applications. These tools are, as listed in their website:
 
 * `pocketsphinx` — lightweight recognizer library written in C.
 * `sphinxbase` — support library required by Pocketsphinx
@@ -51,13 +51,13 @@ Practically the language model and the lexicon are both single files, whereas th
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads.png)
 
-Each language should have at least the three resources. The case for Spanish is as follows
+Each language should have at least the three resources. The case for Spanish is as follows:
 
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/cmusphinx_downloads_es.png)
 
 >**NOTE**
 >
->For debian base systems, the english models can be downloaded by 
+>For debian base systems, English models can be downloaded by 
 >```sudo apt-get install pocketsphinx-en-us```
 
 ## Transcribed audio files
