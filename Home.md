@@ -6,7 +6,7 @@ Welcome to the cmusphinx-models wiki! Here you can find the installation details
 * English
   * [Installation](/collectivat/cmusphinx-models/wiki/Installation)
   * [Example tasks](/collectivat/cmusphinx-models/wiki/Example-tasks)
-  * [Programming with pocketsphinx](cmusphinx-models/wiki/Programming-with-pocketsphinx)
+  * [Programming with pocketsphinx](/cmusphinx-models/wiki/Programming-with-pocketsphinx)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
 
