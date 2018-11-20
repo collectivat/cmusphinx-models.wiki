@@ -2,7 +2,8 @@ In order to access the full capabilities of `pocketsphinx` toolkit we need to be
 
 # Python installation
 Let's make sure that we have a modern version of python. Additionally to install python libraries we want to have pip, and we also would like to work with virtual environments, through `virtualenv`. This way we keep our local environment clean and work in isolated environments for each python project.
- 
+
+---
 ## Debian based Linux
 ```
 sudo apt-get install python3, python-pip
@@ -14,6 +15,7 @@ sudo pip3 install virtualenv
 brew install pip3
 pip3 install virtualenv
 ```
+---
 
 Now check that everything is working as expected by doing:
 
@@ -27,6 +29,7 @@ To exit the virtual environment just type `deactivate`.
 # PocketSphinx in Python
 Assuming that we already have `pocketsphinx` installed, now we want to install its python wrapper. For that we first need to install a couple of things more
 
+---
 ## Debian based Linux
 ```
 sudo apt-get install swig
@@ -37,6 +40,7 @@ sudo apt-get install libpulse-dev
 ```
 brew install swig
 ```
+---
 
 `swig` is the main wrapper tool that connects `pocketsphinx`s C code to it python wrappers. Finally we are ready to  install `pocketsphinx` for python. First activate the virtual environment via `source venv/bin/activate` and then:
 
