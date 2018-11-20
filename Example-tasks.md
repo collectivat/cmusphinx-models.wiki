@@ -6,8 +6,8 @@ The exact examples are in Catalan and you will need the [models](https://cloud.l
 All of the modern cloud based Automated Speech Recognition (ASR) solutions, accepts audio files of limited length, usually around 20 seconds. However by using `pocketsphinx` toolkit, we can transcribe audio of any length without the need for pre-segmentation.
 
 ```
-pocketsphinx_continuous -hmm ca-es/acoustic-model / -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/a01c8adcf0e8bfc137ee_0.000_64.032.wav 2>/dev/null
-pocketsphinx_continuous -hmm ca-es/acoustic-model / -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/6f2a15ff600687b7973b_0.000_658.968.wav 2>/dev/null
+pocketsphinx_continuous -hmm ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/a01c8adcf0e8bfc137ee_0.000_64.032.wav 2>/dev/null
+pocketsphinx_continuous -hmm ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/6f2a15ff600687b7973b_0.000_658.968.wav 2>/dev/null
 ```
 
 Even if the file is very long, audio is processed gradually and the text appears immediately as the segment has finished processing.
