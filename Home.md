@@ -7,7 +7,7 @@ Welcome to the cmusphinx-models wiki! Here you can find the installation details
   * [Installation](/collectivat/cmusphinx-models/wiki/Installation)
   * [Example tasks](/collectivat/cmusphinx-models/wiki/Example-tasks)
   * [Programming with pocketsphinx](/collectivat/cmusphinx-models/wiki/Programming-with-pocketsphinx)
-  * [Training and Development]()
+  * [Training and Development](/collectivat/cmusphinx-models/wiki/Training-and-Development)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
 
@@ -17,7 +17,7 @@ You can see in the table how complete the wiki is for each language:
 
 | Language | Content |
 | -------- | ------- |
-| English | 80% |
+| English | 90% |
 | Catalan | 35% |
 | Spanish | 0% |
 
