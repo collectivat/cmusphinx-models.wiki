@@ -23,6 +23,7 @@ Below we have the compilation commands for a local installation, hence with the 
 ./autogen.sh --prefix=~/sphinx/local
 ./configure --prefix=~/sphinx/local
 make
+make check
 make install
 ```
 
@@ -31,6 +32,7 @@ make install
 ./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
 ./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
 make
+make check
 make install
 ```
 
@@ -39,10 +41,23 @@ make install
 ./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
 ./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
 make
+make check
 make install
+```
+If you compiled them with a prefix then as a final step you need to add these paths to your `./profile`. Just use a text editor to the following lines to `./profile` and don't forget to do `source ./profile` for your active terminal session.
+
+```
+export PATH=/home/user/sphinx/local/bin:$PATH
+export LD_LIBRARY_PATH=/home/baybars/scripts/sphinx/local/lib:$LD_LIBRARY_PATH
+export PKG_CONFIG_PATH=/home/baybars/scripts/sphinx/local/pkgconfig:$PKG_CONFIG_PATH
 ```
 
 ## Mac OSX
 There is an easy solution for downloading and compiling the codebase for Mac OSX. All of the compilation tasks explained above is encapsulated in a custom `brew`. For an in depth explanation and the scripts themselves, please go to the [repository](/watsonbox/homebrew-cmu-sphinx) of the user watsonbox.
 
 ---
+
+# Adaptation
+
+One of the more interesting functionalities of speech tools is the ability to create specific models for specific situations or speakers. Starting from a generic acoustic model, we can have an adaptation for a specific user voice, a sound condition (like a noisy background), or a recording hardware. You can find a very in depth tutorial within the [CMUSphinx webpage](https://cmusphinx.github.io/wiki/tutorialadapt/).
+
