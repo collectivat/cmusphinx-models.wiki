@@ -14,3 +14,32 @@ sudo pip3 install virtualenv
 brew install pip3
 pip3 install virtualenv
 ```
+
+Now check that everything is working as expected by doing:
+
+```
+virtualenv --python=python3 venv
+source venv/bin/activate
+```
+
+To exit the virtual environment just type `deactivate`.
+
+# PocketSphinx in Python
+Assuming that we already have `pocketsphinx` installed, now we want to install its python wrapper. For that we first need to install a couple of things more
+
+## Debian based Linux
+```
+sudo apt-get install swig
+sudo apt-get install libpulse-dev
+```
+
+## Mac OS
+```
+brew install swig
+```
+
+`swig` is the main wrapper tool that connects `pocketsphinx`s C code to it python wrappers. Finally we are ready to  install `pocketsphinx` for python. First activate the virtual environment via `source venv/bin/activate` and then:
+
+```
+pip install pocketsphinx
+```
