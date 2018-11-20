@@ -8,8 +8,10 @@ git clone https://github.com/cmusphinx/sphinxbase
 git clone https://github.com/cmusphinx/sphinxtrain
 git clone https://github.com/cmusphinx/pocketsphinx
 ```
-
+---
 ## Debian Linux
 
 ## Mac OSX
 There is an easy solution for downloading and compiling the codebase for Mac OSX. All of the compilation tasks explained above is encapsulated in a custom `brew`. For an in depth explanation and the scripts themselves, please go to the [repository](/watsonbox/homebrew-cmu-sphinx) of the user watsonbox.
+
+---
