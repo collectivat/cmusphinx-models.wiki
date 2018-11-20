@@ -3,5 +3,6 @@
   * [Installation](/collectivat/cmusphinx-models/wiki/Installation)
   * [Example tasks](/collectivat/cmusphinx-models/wiki/Example-tasks)
   * [Programming with pocketsphinx](/collectivat/cmusphinx-models/wiki/Programming-with-pocketsphinx)
+  * [Training and Development](/collectivat/cmusphinx-models/wiki/Training-and-Development)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
