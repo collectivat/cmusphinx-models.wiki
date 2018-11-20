@@ -17,17 +17,17 @@ This functionality checks whether a word has been uttered in an audio or not. It
 
 Let's find out where in which of the files the word _feminisme_ has been uttered.
 ```
-wav/0055826ff62602db7b94_48.300_54.620.wav
-wav/01ea2f6494ed37b6fdbd_421.660_429.020.wav
-wav/01ea2f6494ed37b6fdbd_438.220_452.500.wav
-wav/6f2a15ff600687b7973b_527.580_541.660.wav
-wav/6f2a15ff600687b7973b_513.220_527.300.wav
-wav/0d59f21b1beb27dbea45_106.900_114.660.wav
+wav/vallet/0055826ff62602db7b94_48.300_54.620.wav
+wav/vallet/01ea2f6494ed37b6fdbd_421.660_429.020.wav
+wav/vallet/01ea2f6494ed37b6fdbd_438.220_452.500.wav
+wav/vallet/6f2a15ff600687b7973b_527.580_541.660.wav
+wav/vallet/6f2a15ff600687b7973b_513.220_527.300.wav
+wav/vallet/0d59f21b1beb27dbea45_106.900_114.660.wav
 ```
 
 Using the command
 ```
-pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict ca-es/pronounciation-dictionary.dict -infile wav/0055826ff62602db7b94_48.300_54.620.wav 2>/dev/null
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/0055826ff62602db7b94_48.300_54.620.wav 2>/dev/null
 ```
 
 # Keyword lists and pronunciation dictionary
@@ -40,7 +40,7 @@ printf "no\ns'esverin" > vallet.kws
 
 and input this file to `pocketsphinx_continous` using the `-kws` option
 ```
-pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile wav/6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
 ```
 This time `pocketsphinx` just returned _no_. The problem is not in the models or the tool, but is explained in the error. If you execute the same command but without the `2>/dev/null` in the end you will see the ERROR:
 ```
