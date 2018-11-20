@@ -46,8 +46,15 @@ This time `pocketsphinx` just returned _no_. The problem is not in the models or
 ```
 ERROR: "kws_search.c", line 528: Word 's'esverin' in phrase 's'esverin' is missing in the dictionary
 ```
-it is because the file `ca-es/pronounciation-dictionary.dict` is missing the word _s'esverin_. In order to do this search we need to add it, using the phonemes defined in the model. You can find the list here.
+it is because the file `ca-es/pronounciation-dictionary.dict` is missing the word _s'esverin_. In order to do this search we need to add it, using the phonemes defined in the model. You can find a table [here](https://github.com/collectivat/cmusphinx-models/blob/master/scripts/ipa2cmusphinx.csv), which shows which [International Phonetic Alphabet](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet)(IPA) character corresponds to which CMUSphinx phoneme. This table only applies to our Catalan model, if you are using any other language or model, the phoneme symbol that `pocketsphinx` uses would be different.
 
 Now add the word _s'esverin_ with its phonetic representation to the dictionary file and try the command again. You should end up with both _no_ and _s'esverin_ as an output. 
 
 If you were able to successfully execute this task, congratulations, you learned basics for building a voice activation front-end.
+
+> **NOTE**
+>
+> The IPA representation of _s'esverin_ is `səsβˈɛɾin`.
+>
+> There are multiple free and open tools to get the phonetic writing of words. The most common one is `espeak`. The command in `espeak` would be:
+> `espeak -vca s\'esverin --ipa -q`
