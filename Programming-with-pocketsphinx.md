@@ -43,3 +43,9 @@ brew install swig
 ```
 pip install pocketsphinx
 ```
+
+You can test your installation in the interactive shell by typing 
+```
+python -c "import pocketsphinx"
+```
+If you did not get the error `ImportError: No module named 'pocketsphinx'` your installation was successful.
