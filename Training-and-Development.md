@@ -59,9 +59,9 @@ There is an easy solution for downloading and compiling the codebase for Mac OSX
 
 # Adaptation
 
-One of the more interesting functionalities of speech tools is the ability to create specific models for specific situations or speakers. Starting from a generic acoustic model, we can have an adaptation for a specific user voice, a sound condition (like a consistently noisy background), or a specific recording hardware. You can find a very in depth tutorial within the [CMUSphinx webpage](https://cmusphinx.github.io/wiki/tutorialadapt/).
+One of the more interesting functionalities of speech tools is the ability to create specific models for specific situations or speakers. Starting from a generic acoustic model, we can have an adaptation for a specific user voice, a sound condition (like a consistently noisy background), or a specific recording hardware. You can find a very in depth tutorial within the [CMUSphinx webpage](https://cmusphinx.github.io/wiki/tutorialadapt/). And execute them easily using our [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) and additional [resources](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj) which includes audio files for training, their transcripts and the path reference files, ready for execution.
 
-In order to execute the steps of the tutorial you will need these executables from your CMUSphinx library. `sphinx_fe` for feature extraction; `pocketsphinx_mdef_convert` in case your mdef (mixture weights) file is in binary format and `bw` to collect statistics from the adaptation data.
+In order to follow the steps of the tutorial you will need these executables from your CMUSphinx library. `sphinx_fe` for feature extraction; `pocketsphinx_mdef_convert` in case your mdef (mixture weights) file is in binary format and `bw` to collect statistics from the adaptation data.
 
 The actual adaptation tools are `mllr_solve` and `map_adapt` which refer to the methods, Maximum Likelihood Linear Regression(MLLR) and Maximum a posteriori Probability (MAP). MLLR creates a transformation file that interacts with the decoding process during runtime, whereas MAP actually modifies the parameters in the acoustic model. Quoting the CMUSphinx tutorial:
 
