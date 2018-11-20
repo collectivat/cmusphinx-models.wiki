@@ -53,3 +53,11 @@ You can test your installation in the interactive shell by typing
 python -c "import pocketsphinx"
 ```
 If you did not get the error `ImportError: No module named 'pocketsphinx'` your installation was successful.
+
+# Examples
+Now we can execute the script `test_ps_scripts.py` that includes many different tasks. Although most of them executable from the command line tool, now we have access to more information such as the time stamps and match confidence. 
+```
+python scripts/test_ps_scripts.py
+```
+
+Now open the script with you favorite text editor and start changing the files, keywords that you want to be searched and language models. 
