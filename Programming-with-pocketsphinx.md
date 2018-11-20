@@ -60,4 +60,5 @@ Now we can execute the script `test_ps_scripts.py` that includes many different 
 python scripts/test_ps_scripts.py
 ```
 
-Now open the script with you favorite text editor and start changing the files, keywords that you want to be searched and language models. 
+Now open the script with you favorite text editor and start changing the files, keywords that you want to be searched and language models. You can do this by changing the contents of the config dictionary and then calling the pertinent method.
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/ps_config.png)
