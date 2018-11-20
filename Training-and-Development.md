@@ -10,6 +10,37 @@ git clone https://github.com/cmusphinx/pocketsphinx
 ```
 ---
 ## Debian Linux
+First we make sure that the requirements are installed
+```
+sudo apt-get install pkg-config autoconf automake libtool
+```
+Then step by step we will compile the tools in the order `sphinxbase`, `sphinxtrain`, `pocketsphinx`; the order is only important for `sphinxbase` which needs to come first.
+
+Below we have the compilation commands for a local installation, hence with the use of prefixes. Otherwise do a systemwide install as a superuser.
+
+**`sphinxbase`**
+```
+./autogen.sh --prefix=~/sphinx/local
+./configure --prefix=~/sphinx/local
+make
+make install
+```
+
+**`sphinxtrain`**
+```
+./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+make
+make install
+```
+
+**`pocketsphinx`**
+```
+./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+make
+make install
+```
 
 ## Mac OSX
 There is an easy solution for downloading and compiling the codebase for Mac OSX. All of the compilation tasks explained above is encapsulated in a custom `brew`. For an in depth explanation and the scripts themselves, please go to the [repository](/watsonbox/homebrew-cmu-sphinx) of the user watsonbox.
