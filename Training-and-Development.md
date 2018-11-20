@@ -59,7 +59,7 @@ There is an easy solution for downloading and compiling the codebase for Mac OSX
 
 # Adaptation
 
-One of the more interesting functionalities of speech tools is the ability to create specific models for specific situations or speakers. Starting from a generic acoustic model, we can have an adaptation for a specific user voice, a sound condition (like a noisy background), or a recording hardware. You can find a very in depth tutorial within the [CMUSphinx webpage](https://cmusphinx.github.io/wiki/tutorialadapt/).
+One of the more interesting functionalities of speech tools is the ability to create specific models for specific situations or speakers. Starting from a generic acoustic model, we can have an adaptation for a specific user voice, a sound condition (like a consistently noisy background), or a specific recording hardware. You can find a very in depth tutorial within the [CMUSphinx webpage](https://cmusphinx.github.io/wiki/tutorialadapt/).
 
 In order to execute the steps of the tutorial you will need these executables from your CMUSphinx library. `sphinx_fe` for feature extraction; `pocketsphinx_mdef_convert` in case your mdef (mixture weights) file is in binary format and `bw` to collect statistics from the adaptation data.
 
