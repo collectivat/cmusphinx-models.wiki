@@ -31,24 +31,23 @@ pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict c
 ```
 
 # Llistes de paraules clau i diccionari de pronunciació
-`pocketsphinx` pot cercar més d'una paraula clau a la vegada fent servir un fitxer _keyword llista_. Per crear-ne, simplement obriu el vostre editor de text preferit i escriviu les paraules que voleu cercar cadascuna en una altra línia.
+`pocketsphinx` pot cercar més d'una paraula clau a la vegada fent servir un fitxer de _llista de paraules claus_. Per crear-ne, simplement obriu el vostre editor de text preferit i escriviu les paraules que voleu cercar cadascuna en una altra línia.
 
 En aquest exemple volem buscar tant la paraula _no_ com la veritat_. Per generar l'arxiu de kws, només podem utilitzar l'eina `printf`, si ho teniu:
 ```
 printf "no\ns'esverin"> vallet.kws
 ```
-`` `
 
 i introduïu aquest fitxer a `pocketsphinx_continous` usant l'opció` -kws`
 ```
 pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
 ```
 
-Aquesta vegada, `pocketsphinx` acaba de tornar _no_. El problema no està en els models ni en l'eina, però s'explica en l'error. Si executeu el mateix ordre però sense el `2> / dev / null 'al final, veureu l'ERROR:
+Aquesta vegada, `pocketsphinx` acaba de tornar _no_. El problema no està en els models ni en l'eina, però s'explica en l'error. Si executeu el mateix ordre però sense el `2> / dev / null 'al final, veureu l'error:
 ```
 ERROR: "kws_search.c", line 528: Word 's'esverin' in phrase 's'esverin' is missing in the dictionary
 ```
-és perquè el fitxer `ca-es / pronounciation-dictionary.dict` falta en la paraula _s'esverin_. Per fer aquesta cerca, hem d'afegir-lo, utilitzant els fonemes definits en el model. Podeu trobar una taula [aquí] (https://github.com/collectivat/cmusphinx-models/blob/master/scripts/ipa2cmusphinx.csv), que mostra quina [Alfabet Fonònic Internacional] (https: //en.wikipedia .org / wiki / International_Phonetic_Alphabet) (IPA) correspon a quin fonema CMUSphinx. Aquesta taula només s'aplica al nostre model català, si esteu utilitzant qualsevol altre llenguatge o model, el símbol fonèric que utilitza 'pocketocksex' seria diferent.
+és perquè el fitxer `ca-es/pronounciation-dictionary.dict` falta en la paraula _s'esverin_. Per fer aquesta cerca, hem d'afegir-lo, utilitzant els fonemes definits en el model. Podeu trobar una taula[aquí] (https://github.com/collectivat/cmusphinx-models/blob/master/scripts/ipa2cmusphinx.csv), que mostra quin caràcter de [Alfabet Fonònic Internacional](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet)(IPA) correspon a quin fonema CMUSphinx. Aquesta taula només s'aplica al nostre model català, si esteu utilitzant qualsevol altre llenguatge o model, el símbol fonètic que utilitza `pocketsphinx` seria diferent.
 
 Hauríeu d'acabar amb _no_ i _s'esverin_ com a resultat.
 
