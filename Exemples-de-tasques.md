@@ -15,7 +15,7 @@ Fins i tot si el fitxer és molt llarg, l'àudio es processa de forma gradual i 
 # Localització de paraules clau
 Aquesta funcionalitat comprova si una paraula s'ha pronunciat en un àudio o no. Funciona de forma relativament ràpida i, per als productes moderns d'activació per veu, s'utilitzen algoritmes similars.
 
-Anem a descobrir on en quins dels fitxers s'ha pronunciat la paraula _feminisme_.
+Anem a descobrir on en quins dels fitxers s'ha pronunciat la paraula _feminisme_,
 ```
 wav/vallet/0055826ff62602db7b94_48.300_54.620.wav
 wav/vallet/01ea2f6494ed37b6fdbd_421.660_429.020.wav
@@ -25,7 +25,7 @@ wav/vallet/6f2a15ff600687b7973b_513.220_527.300.wav
 wav/vallet/0d59f21b1beb27dbea45_106.900_114.660.wav
 ```
 
-Ús de la comanda
+executant:
 ```
 pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/0055826ff62602db7b94_48.300_54.620.wav 2>/dev/null
 ```
