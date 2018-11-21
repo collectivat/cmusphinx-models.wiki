@@ -3,7 +3,7 @@ Hi ha diverses coses que podeu fer utilitzant el kit d'eines `pocketsphinx`. Hi 
 Els exemples exactes són en català i necessitarà els [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj).
 
 # Transcripció d'àudio llarga
-Totes les solucions de reconeixement automàtic de veu (ASR) basades en núvol moderns accepten fitxers d'àudio de durada limitada, generalment al voltant de 20 segons. Tanmateix, utilitzant el kit de eines `pocketsphinx`, podem transcriure àudio de qualsevol longitud sense necessitat de pre-segmentació.
+Totes les solucions de reconeixement automàtic de la parla (RAP) basades en núvol moderns accepten fitxers d'àudio de durada limitada, generalment al voltant de 20 segons. Tanmateix, utilitzant el kit de eines `pocketsphinx`, podem transcriure àudio de qualsevol longitud sense necessitat de pre-segmentació.
 
 ```
 pocketsphinx_continuous -hmm ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/a01c8adcf0e8bfc137ee_0.000_64.032.wav 2>/dev/null
