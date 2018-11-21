@@ -47,7 +47,7 @@ Aquesta vegada, `pocketsphinx` acaba de tornar _no_. El problema no està en els
 ```
 ERROR: "kws_search.c", line 528: Word 's'esverin' in phrase 's'esverin' is missing in the dictionary
 ```
-és perquè el fitxer `ca-es/pronounciation-dictionary.dict` falta en la paraula _s'esverin_. Per fer aquesta cerca, hem d'afegir-lo, utilitzant els fonemes definits en el model. Podeu trobar una taula[aquí] (https://github.com/collectivat/cmusphinx-models/blob/master/scripts/ipa2cmusphinx.csv), que mostra quin caràcter de [Alfabet Fonònic Internacional](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet)(IPA) correspon a quin fonema CMUSphinx. Aquesta taula només s'aplica al nostre model català, si esteu utilitzant qualsevol altre llenguatge o model, el símbol fonètic que utilitza `pocketsphinx` seria diferent.
+és perquè el fitxer `ca-es/pronounciation-dictionary.dict` falta en la paraula _s'esverin_. Per fer aquesta cerca, hem d'afegir-lo, utilitzant els fonemes definits en el model. Podeu trobar una taula [aquí](https://github.com/collectivat/cmusphinx-models/blob/master/scripts/ipa2cmusphinx.csv), que mostra quin caràcter de [Alfabet Fonònic Internacional](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet)(IPA) correspon a quin fonema CMUSphinx. Aquesta taula només s'aplica al nostre model català, si esteu utilitzant qualsevol altre llenguatge o model, el símbol fonètic que utilitza `pocketsphinx` seria diferent.
 
 Hauríeu d'acabar amb _no_ i _s'esverin_ com a resultat.
 
