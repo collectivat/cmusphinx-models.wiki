@@ -1,6 +1,6 @@
 Hi ha diverses coses que podeu fer utilitzant el kit d'eines `pocketsphinx`. Hi ha una bona visió general com a part del tutorial [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialbeforestart/). Però aquí hi ha alguns exemples pràctics, que són executables a través de la línia d'ordres.
 
-Els exemples exactes són en català i necessitarà els [models] (https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj).
+Els exemples exactes són en català i necessitarà els [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj).
 
 # Transcripció d'àudio llarga
 Totes les solucions de reconeixement automàtic de veu (ASR) basades en núvol moderns accepten fitxers d'àudio de durada limitada, generalment al voltant de 20 segons. Tanmateix, utilitzant el kit de eines `pocketsphinx`, podem transcriure àudio de qualsevol longitud sense necessitat de pre-segmentació.
