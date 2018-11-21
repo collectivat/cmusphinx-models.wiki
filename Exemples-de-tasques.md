@@ -1,0 +1,45 @@
+Hi ha diverses coses que podeu fer utilitzant el kit d'eines `pocketsphinx`. Hi ha una bona visió general com a part del tutorial [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialbeforestart/). Però aquí hi ha alguns exemples pràctics, que són executables a través de la línia d'ordres.
+
+Els exemples exactes són en català i necessitarà els [models] (https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj).
+
+# Transcripció d'àudio llarga
+Totes les solucions de reconeixement automàtic de veu (ASR) basades en núvol moderns accepten fitxers d'àudio de durada limitada, generalment al voltant de 20 segons. Tanmateix, utilitzant el kit de eines `pocketsphinx`, podem transcriure àudio de qualsevol longitud sense necessitat de pre-segmentació.
+
+```
+pocketsphinx_continuous -hmm ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/a01c8adcf0e8bfc137ee_0.000_64.032.wav 2>/dev/null
+pocketsphinx_continuous -hmm ca-es/acoustic-model/ -lm ca-es/language-model.lm.bin -dict ca-es/pronunciation-dictionary.dict -infile wav/long/6f2a15ff600687b7973b_0.000_658.968.wav 2>/dev/null
+```
+
+Fins i tot si el fitxer és molt llarg, l'àudio es processa de forma gradual i el text apareix immediatament a mesura que el segment ha acabat de processar.
+
+# Localització de paraules clau
+Aquesta funcionalitat comprova si una paraula s'ha pronunciat en un àudio o no. Funciona de forma relativament ràpida i, per als productes moderns d'activació per veu, s'utilitzen algoritmes similars.
+
+Anem a descobrir on en quins dels fitxers s'ha pronunciat la paraula _feminisme_.
+```
+wav/vallet/0055826ff62602db7b94_48.300_54.620.wav
+wav/vallet/01ea2f6494ed37b6fdbd_421.660_429.020.wav
+wav/vallet/01ea2f6494ed37b6fdbd_438.220_452.500.wav
+wav/vallet/6f2a15ff600687b7973b_527.580_541.660.wav
+wav/vallet/6f2a15ff600687b7973b_513.220_527.300.wav
+wav/vallet/0d59f21b1beb27dbea45_106.900_114.660.wav
+```
+
+Ús de la comanda
+```
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -keyphrase feminisme -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/0055826ff62602db7b94_48.300_54.620.wav 2>/dev/null
+```
+
+# Llistes de paraules clau i diccionari de pronunciació
+`pocketsphinx` pot cercar més d'una paraula clau a la vegada fent servir un fitxer _keyword llista_. Per crear-ne, simplement obriu el vostre editor de text preferit i escriviu les paraules que voleu cercar cadascuna en una altra línia.
+
+En aquest exemple volem buscar tant la paraula _no_ com la veritat_. Per generar l'arxiu de kws, només podem utilitzar l'eina `printf`, si ho teniu:
+```
+printf "no\ns'esverin"> vallet.kws
+```
+`` `
+
+i introduïu aquest fitxer a `pocketsphinx_continous` usant l'opció` -kws`
+```
+pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
+```
