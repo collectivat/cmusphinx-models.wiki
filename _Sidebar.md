@@ -6,3 +6,4 @@
   * [Training and Development](/collectivat/cmusphinx-models/wiki/Training-and-Development)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
+  * [Exemples de tasques](/collectivat/cmusphinx-models/wiki/Exemples-de-tasques)
