@@ -1,7 +1,7 @@
-En aquesta secció explicarem com instal·lar les eines de formació i desenvolupament de CMUSphinx. A diferència de l'ús casual de `pocketsphinx`, és necessari descarregar i compilar el codi de CMUSphinx per executar tasques avançades com ara la formació i adaptació de models acústics.
+En aquesta secció explicarem com instal·lar les eines d'entrenament i desenvolupament de CMUSphinx. A diferència de l'ús bàsic de `pocketsphinx`, és necessari descarregar i compilar el codi de CMUSphinx per a executar tasques avançades com ara entrenament i adaptació de models acústics.
 
 # Instal·lació
-Per als passos següents, necessitem descarregar i compilar tres de les eines CMUSphinx; és a dir, `sphinxbase`, `sphinxtrain`, així com `pocketsphinx`. Les versions més actualitzades estan a [github](/cmusphinx). Per tant, simplement cloneu els tres dipòsits.
+Per als passos següents, hem de descarregar i compilar tres de les eines de CMUSphinx; és a dir, `sphinxbase`, `sphinxtrain`, així com `pocketsphinx`. Les versions més actualitzades es troben en [github](/cmusphinx). Per tant, simplement cloneu els tres repositoris.
 
 ```
 git clone https://github.com/cmusphinx/sphinxbase
@@ -10,14 +10,14 @@ git clone https://github.com/cmusphinx/pocketsphinx
 ```
 ---
 ## Debian Linux
-Primer ens assegurem que els requisits estan instal·lats
+Primer ens assegurem de que els requisits estan instal·lats
 ```
 sudo apt-get install pkg-config autoconf automake libtool
 ```
 
-A continuació, pas a pas compilarem `sphinxbase`, `sphinxtrain`, `pocketsphinx`; l'ordre de compilació és important només per a `sphinxbase` que ha de venir primer.
+Llavors, compilarem `sphinxbase`, `sphinxtrain`, `pocketsphinx` un per un i amb aquest ordre; l'ordre de compilació és important sobretot per a `sphinxbase` que ha de ser el primer en compilar.
 
-A continuació tenim les opcions de compilació per a una instal·lació local, per tant amb l'ús de prefixos. En cas contrari, feu una instal·lació a tot el sistema com a superusuari.
+A continuació tenim les opcions de compilació per a una instal·lació local, per tant amb l'ús de prefixos. En cas contrari, feu una instal·lació en tot el sistema com superusuari.
 **`sphinxbase`**
 ```
 ./autogen.sh --prefix=~/sphinx/local
@@ -45,7 +45,7 @@ make check
 make install
 ```
 
-Si els heu compilat amb un prefix, com a pas final, heu d'afegir aquests "paths" al vostre `./profile`. Només heu d'utilitzar un editor de text per afegit les línies a baix al fitxer de `./profile` i no us oblideu de fer `source ./profile` en la vostra sessió de actual de terminal.
+Si heu compilat amb un prefix, llavors, per últim, heu d'afegir aquests "paths" al vostre `./profile`. Només heu d'utilitzar un editor de text per afegir les següents línies al fitxer de `./profile` i no oblideu-vos de fer `source ./profile` en la vostra sessió actual de terminal.
 
 ```
 export PATH=/home/user/sphinx/local/bin:$PATH
@@ -54,13 +54,13 @@ export PKG_CONFIG_PATH=/home/baybars/scripts/sphinx/local/pkgconfig:$PKG_CONFIG_
 ```
 
 ## Mac OSX
-Hi ha una solució fàcil per descarregar i compilar la base de codis per a Mac OSX. Totes les tasques de compilació explicades anteriorment estan encapsulades en un `brew 'personalitzat. Per obtenir una explicació a fons i els propis scripts, aneu al [repositori] (/ watsonbox / homebrew-cmu-sphinx) de l'usuari watsonbox.
+Hi ha una solució fàcil per descarregar i compilar la base de codis per a Mac OSX. Totes les tasques de compilació explicades anteriorment estan encapsulades en un `brew` personalitzat. Per obtenir una explicació a fondo i els propis scripts, aneu al [repositori](/watsonbox/homebrew-cmu-sphinx) de l'usuari watsonbox.
 
 ---
 
 ## Adaptació
 
-Una de les funcionalitats més interessants de les eines de la parla és la capacitat de crear models específics per a situacions o parlants específiques. A partir d'un model acústic genèric, podem tenir una adaptació per a una veu d'usuari específica, una condició sonora (com soroll de fons), o un maquinari d'enregistrament específic. Podeu trobar un tutorial en profunditat a la pàgina [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialadapt/). I executeu-los fàcilment utilitzant els nostres [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj) que inclou fitxers d'àudio per a la formació, les seves transcripcions i els fitxers de referència de ruta, preparats per a l'execució.
+Una de les funcionalitats més interessants de les eines de la parla és la capacitat de crear models específics per a situacions o parlants específiques. A partir d'un model acústic genèric, podem tenir una adaptació per a una veu d'usuari específic, una condició sonora (com soroll de fons), o un maquinari d'enregistrament específic. Podeu trobar un tutorial en profunditat a la pàgina [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialadapt/). I executeu-los fàcilment utilitzant els nostres [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj) que inclou fitxers d'àudio per a la formació, les seves transcripcions i els fitxers de referència de ruta, preparats per a l'execució.
 
 Per seguir els passos del tutorial, necessiteu aquests executables des de la vostra biblioteca CMUSphinx. `sphinx_fe` per a l'extracció de funcions; `pocketsphinx_mdef_convert` en cas que el fitxer mdef (mixture weights) estigui en format binari i `bw` per recopilar estadístiques de les dades d'adaptació.
 
