@@ -10,14 +10,14 @@ Welcome to the cmusphinx-models wiki! Here you can find the installation details
   * [Training and Development](/collectivat/cmusphinx-models/wiki/Training-and-Development)
 * Català
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
-
+  * [Exemples de tasques](/collectivat/cmusphinx-models/wiki/Exemples-de-tasques)
 ---
 
 You can see in the table how complete the wiki is for each language:
 
 | Language | Content |
 | -------- | ------- |
-| English | 90% |
-| Catalan | 35% |
+| English | 95% |
+| Catalan | 45% |
 | Spanish | 0% |
 
