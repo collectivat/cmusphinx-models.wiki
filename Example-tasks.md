@@ -15,7 +15,7 @@ Even if the file is very long, audio is processed gradually and the text appears
 # Keyword spotting
 This functionality checks whether a word has been uttered in an audio or not. It works relatively fast, and for modern voice activation products, similar algorithms are used.
 
-Let's find out where in which of the files the word _feminisme_ has been uttered.
+Let's find out in which of the files the word _feminisme_ has been uttered.
 ```
 wav/vallet/0055826ff62602db7b94_48.300_54.620.wav
 wav/vallet/01ea2f6494ed37b6fdbd_421.660_429.020.wav
