@@ -46,3 +46,18 @@ brew install swig
 ```
 pip install pocketsphinx
 ```
+
+Podeu comprovar la vostra instal·lació al shell, escrivint
+```
+python -c "import pocketsphinx"
+```
+Si no heu obtingut l'error `ImportError: No module named 'pocketsphinx'` la vostra instal·lació ha tingut èxit.
+
+## Exemples
+Ara podem executar el script `test_ps_tasks.py` que inclou diverses tasques. Encara que la majoria d'ells siguin executables des del terminal, ara tenim accés a més informació, com ara els temps d'inici i final de les paraules, i la precisió.
+```
+scripts python/test_ps_tasks.py
+```
+
+Ara obriu el guió amb l'editor de text favorit i comenceu a canviar els fitxers, les paraules clau que voleu cercar i els models d'idiomes. Podeu fer-ho modificant el contingut del diccionari de configuració i trucant al mètode corresponent.
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/ps_config.png)
