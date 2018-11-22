@@ -27,3 +27,22 @@ Per sortir de l'entorn virtual escriviu `deactivate`.
 
 # PocketSphinx a Python
 Suposant que ja tenim `pocketsphinx` instal·lada, ara volem instal·lar el contenidor de python. Per això primer hem d'instal·lar un parell de coses més
+
+---
+## Debian based Linux
+```
+sudo apt-get install swig
+sudo apt-get install libpulse-dev
+```
+
+## Mac OS
+```
+brew install swig
+```
+---
+
+`swig` és l'eina de contenidor principal que connecta el codi de `pocketshinx` programmat en C amb els seus contenidors en python. Finalment estem preparats per instal·lar `pocketsphinx` per python. Primer activeu l'entorn virtual mitjançant `source venv/bin/activate` i després:
+
+```
+pip install pocketsphinx
+```
