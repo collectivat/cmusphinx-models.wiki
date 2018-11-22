@@ -1,7 +1,7 @@
-En aquesta secció explicarem com instal·lar les eines de formació i desenvolupament de CMUSphinx. A diferència de l'ús casual de 'pocketsphinx', és necessari descarregar i compilar el codi de CMUSphinx per executar tasques avançades com ara la formació i adaptació de models acústics.
+En aquesta secció explicarem com instal·lar les eines de formació i desenvolupament de CMUSphinx. A diferència de l'ús casual de `pocketsphinx`, és necessari descarregar i compilar el codi de CMUSphinx per executar tasques avançades com ara la formació i adaptació de models acústics.
 
 # Instal·lació
-Per als passos següents, necessitem descarregar i compilar tres de les eines CMUSphinx; és a dir, 'sphinxbase`, `sphinxtrain`, així com `pocketsphinx`. Les versions més actualitzades estan a [github](/cmusphinx). Per tant, simplement cloneu els tres dipòsits.
+Per als passos següents, necessitem descarregar i compilar tres de les eines CMUSphinx; és a dir, `sphinxbase`, `sphinxtrain`, així com `pocketsphinx`. Les versions més actualitzades estan a [github](/cmusphinx). Per tant, simplement cloneu els tres dipòsits.
 
 ```
 git clone https://github.com/cmusphinx/sphinxbase
@@ -15,7 +15,7 @@ Primer ens assegurem que els requisits estan instal·lats
 sudo apt-get install pkg-config autoconf automake libtool
 ```
 
-A continuació, pas a pas compilarem 'sphinxbase', `sphinxtrain`, `pocketsphinx`; l'ordre de compilació és important només per a 'sphinxbase' que ha de venir primer.
+A continuació, pas a pas compilarem `sphinxbase`, `sphinxtrain`, `pocketsphinx`; l'ordre de compilació és important només per a `sphinxbase` que ha de venir primer.
 
 A continuació tenim les opcions de compilació per a una instal·lació local, per tant amb l'ús de prefixos. En cas contrari, feu una instal·lació a tot el sistema com a superusuari.
 **`sphinxbase`**
