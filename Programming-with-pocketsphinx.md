@@ -42,7 +42,7 @@ brew install swig
 ```
 ---
 
-`swig` is the main wrapper tool that connects `pocketsphinx`s C code to it python wrappers. Finally we are ready to  install `pocketsphinx` for python. First activate the virtual environment via `source venv/bin/activate` and then:
+`swig` is the main wrapper tool that connects `pocketsphinx`s C code to its python wrappers. Finally we are ready to  install `pocketsphinx` for python. First activate the virtual environment via `source venv/bin/activate` and then:
 
 ```
 pip install pocketsphinx
