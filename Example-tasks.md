@@ -38,7 +38,7 @@ In this example we want to look for both the word _no_ and _s'esverin_. To gener
 printf "no\ns'esverin" > vallet.kws
 ```
 
-and input this file to `pocketsphinx_continous` using the `-kws` option
+and input this file to `pocketsphinx_continous` using the `-kws` option instead of language model.
 ```
 pocketsphinx_continuous -hmm  ca-es/acoustic-model/ -kws vallet.kws -dict ca-es/pronounciation-dictionary.dict -infile wav/vallet/6f2a15ff600687b7973b_570.260_573.380.wav 2>/dev/null
 ```
