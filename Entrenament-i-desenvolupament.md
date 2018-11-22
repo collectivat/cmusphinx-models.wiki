@@ -52,3 +52,18 @@ export PATH=/home/user/sphinx/local/bin:$PATH
 export LD_LIBRARY_PATH=/home/baybars/scripts/sphinx/local/lib:$LD_LIBRARY_PATH
 export PKG_CONFIG_PATH=/home/baybars/scripts/sphinx/local/pkgconfig:$PKG_CONFIG_PATH
 ```
+
+## Mac OSX
+Hi ha una solució fàcil per descarregar i compilar la base de codis per a Mac OSX. Totes les tasques de compilació explicades anteriorment estan encapsulades en un `brew 'personalitzat. Per obtenir una explicació a fons i els propis scripts, aneu al [repositori] (/ watsonbox / homebrew-cmu-sphinx) de l'usuari watsonbox.
+
+---
+
+## Adaptació
+
+Una de les funcionalitats més interessants de les eines de la parla és la capacitat de crear models específics per a situacions o parlants específiques. A partir d'un model acústic genèric, podem tenir una adaptació per a una veu d'usuari específica, una condició sonora (com un fons sorollós consistent), o un maquinari d'enregistrament específic. Podeu trobar un tutorial en profunditat a la pàgina [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialadapt/). I executeu-los fàcilment utilitzant els nostres [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj) que inclou fitxers d'àudio per a la formació, les seves transcripcions i els fitxers de referència de ruta, preparats per a l'execució.
+
+Per seguir els passos del tutorial, necessiteu aquests executables des de la vostra biblioteca CMUSphinx. `sphinx_fe` per a l'extracció de funcions; `pocketsphinx_mdef_convert` en cas que el fitxer mdef (mixture weights) estigui en format binari i `bw` per recopilar estadístiques de les dades d'adaptació.
+
+Les eines d'adaptació reals són `mllr_solve` i `map_adapt` que fan referència als mètodes, la màxima resolució de la regressió lineal (MLLR) i la màxima probabilitat a posteriori (MAP). MLLR crea un fitxer de transformació que interactua amb el procés de descodificació durant el temps d'execució, mentre que MAP realment modifica els paràmetres del model acústic. Citant el tutorial de CMUSphinx:
+
+_"MLLR is a cheap adaptation method that is suitable when the amount of data is limited. It’s a good idea to use MLLR for online adaptation. MLLR works best for a continuous model. Its effect for semi-continuous models is very limited since semi-continuous models mostly rely on mixture weights. If you want the best accuracy you can combine MLLR adaptation with MAP adaptation below. On the other hand, because MAP requires a lot of adaptation data it is not really practical to use it for continuous models. For continuous models MLLR is more reasonable."_
