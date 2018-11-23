@@ -12,7 +12,7 @@ git clone https://github.com/cmusphinx/pocketsphinx
 ## Debian Linux
 First we make sure that the requirements are installed
 ```
-sudo apt-get install pkg-config autoconf automake libtool
+sudo apt-get install pkg-config autoconf make automake libtool bison python3-dev
 ```
 Then step by step we will compile the tools in the order: `sphinxbase`, `sphinxtrain`, `pocketsphinx`. The order is only important for `sphinxbase`, which needs to come first.
 
