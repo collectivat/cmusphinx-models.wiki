@@ -8,4 +8,4 @@
   * [Instal·lació](/collectivat/cmusphinx-models/wiki/Instal%C2%B7laci%C3%B3)
   * [Exemples de tasques](/collectivat/cmusphinx-models/wiki/Exemples-de-tasques)
   * [Programació amb pocketsphinx](/collectivat/cmusphinx-models/wiki/Programació-amb-pocketsphinx)
-  * [Entrenament i desenvolupament]()
+  * [Entrenament i desenvolupament](/collectivat/cmusphinx-models/wiki/Entrenament-i-desenvolupament)
