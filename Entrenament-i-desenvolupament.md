@@ -29,8 +29,7 @@ make install
 
 **`sphinxtrain`**
 ```
-./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
-./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=<your-sphinxbase-dir>
 make
 make check
 make install
@@ -38,8 +37,7 @@ make install
 
 **`pocketsphinx`**
 ```
-./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
-./configure --prefix=~/sphinx/local --with-sphinxbase=~/sphinx/local --with-sphinxbase-build=<your-sphinxbase-dir>
+./autogen.sh --prefix=~/sphinx/local --with-sphinxbase=<your-sphinxbase-dir>
 make
 make check
 make install
