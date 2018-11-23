@@ -12,7 +12,7 @@ git clone https://github.com/cmusphinx/pocketsphinx
 ## Debian Linux
 Primer ens assegurem de que els requisits estan instal·lats
 ```
-sudo apt-get install pkg-config autoconf automake libtool
+sudo apt-get install pkg-config autoconf make automake libtool bison python3-dev
 ```
 
 Llavors, compilarem `sphinxbase`, `sphinxtrain`, `pocketsphinx` un per un i amb aquest ordre; l'ordre de compilació és important sobretot per a `sphinxbase`, que ha de ser el primer en compilar.
