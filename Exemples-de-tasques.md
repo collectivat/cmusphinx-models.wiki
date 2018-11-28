@@ -1,6 +1,7 @@
 Hi ha diverses coses que podeu fer utilitzant el _toolkit_ `pocketsphinx`. Per una vista general podeu fer una ullada al tutorial de [CMUSphinx](https://cmusphinx.github.io/wiki/tutorialbeforestart/). Però aquí us presentem alguns exemples pràctics, que són executables mitjançant el terminal.
 
-Els exemples exactes estan en català i necessitareu els fitxers dels [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj).
+Els exemples exactes estan en català i necessitareu els fitxers dels [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) i [recursos addicionals](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj). Si voleu provar els models per  castella, podeu descarregar els models de voxforge amb alguns fitxers d'àudio [aquí](https://cloud.laklak.eu/s/cMmtPnKBN6ASdiP).
+
 
 # Transcripció d'àudio llarg
 Totes les solucions de reconeixement automàtic de la parla (RAP) basades en núvols actuals accepten fitxers d'àudio de durada limitada, generalment al voltant de 20 segons. Però, utilitzant el _toolkit_ `pocketsphinx`, podem transcriure àudios de qualsevol durada sense caldre segmentació prèvia.
