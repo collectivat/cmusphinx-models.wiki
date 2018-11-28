@@ -68,6 +68,8 @@ Cada idioma ha de tenir com a mínim aquests tres recursos. El cas del castellà
 
 Per començar a provar les capacitats de reconeixement de veu, podeu descarregar fitxers de veu en un idioma determinat des de la pàgina web de Voxforge. Seguint l'exemple anterior, els fitxers de parla en castellà es poden trobar [aquí](http://www.voxforge.org/es/downloads) i específicament [aquí](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
 
+No obstant això, si vols seguir el tutorial amb els models per castella, pots descarregar-los [aquí](https://cloud.laklak.eu/s/cMmtPnKBN6ASdiP) dins del qual trobareu l'estructura de les carpetes semblant als nostres models per catalan.
+
 > **NOTA**
 >
 > Cada model acústic està entrenat per un mostreig d'àudio determinat. Els valors més habituals són 16kHz i 8kHz. Quan descodifiqueu els enregistraments de veu, assegureu-vos de que el mostreig de fitxers és coherent amb el que el model acústic s'ha entrenat.
