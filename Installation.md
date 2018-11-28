@@ -62,6 +62,8 @@ Each language should have at least the three resources. The case for Spanish is 
 ## Transcribed audio files
 ![](https://github.com/collectivat/cmusphinx-models/blob/master/img/voxforge01.png)
 
+Nevertheless if you want to follow the tutorial using the Spanish models, you can download them [here](https://cloud.laklak.eu/s/cMmtPnKBN6ASdiP) within which you will find the directory path structure similar to our Catalan models.
+
 To start testing the speech recognition capabilities, it is possible to download speech files for a given language from the Voxforge website. Following the above example the Spanish speech files can be found [here](http://www.voxforge.org/es/downloads) and specifically [here](http://www.repository.voxforge1.org/downloads/es/Trunk/Audio/Main/16kHz_16bit/).
 ## 
 > **NOTE**
