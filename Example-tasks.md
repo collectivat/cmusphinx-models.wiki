@@ -1,6 +1,6 @@
 There are multiple things you can do using `pocketsphinx` toolkit. There is a good overview as a part of the [CMUSphinx tutorial](https://cmusphinx.github.io/wiki/tutorialbeforestart/). But here are some practical examples, which are executable through the command line.
 
-The exact examples are in Catalan and you will need the [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) and additional [resources](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj). 
+The exact examples are in Catalan and you will need the [models](https://cloud.laklak.eu/s/MY0SYpTap8w0WuK) and additional [resources](https://cloud.laklak.eu/s/vQLCMWfcTXmAhtj). If you want to try the models for Spanish, you can download the voxforge models with some audio resources [here](https://cloud.laklak.eu/s/cMmtPnKBN6ASdiP).
 
 # Long audio transcription
 All of the modern cloud-based Automated Speech Recognition (ASR) solutions accept audio files of limited length, usually around 20 seconds. However by using `pocketsphinx` toolkit, we can transcribe audio of any length without the need for pre-segmentation.
