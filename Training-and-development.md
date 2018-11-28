@@ -40,7 +40,9 @@ make install
 make
 make check
 make install
-```If you compiled them with a prefix then as a final step you need to add these paths to your `./profile`. Just use a text editor to add the following lines to `./profile` and don't forget to do `source ./profile` for your active terminal session.
+
+```
+If you compiled them with a prefix then as a final step you need to add these paths to your `./profile`. Just use a text editor to add the following lines to `./profile` and don't forget to do `source ./profile` for your active terminal session.
 
 ```
 export PATH=/home/user/sphinx/local/bin:$PATH
