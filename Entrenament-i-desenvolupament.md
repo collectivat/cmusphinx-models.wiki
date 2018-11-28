@@ -18,6 +18,7 @@ sudo apt-get install pkg-config autoconf make automake libtool bison python3-dev
 Llavors, compilarem `sphinxbase`, `sphinxtrain`, `pocketsphinx` un per un i amb aquest ordre; l'ordre de compilació és important sobretot per a `sphinxbase`, que ha de ser el primer en compilar.
 
 A continuació tenim les opcions de compilació per a una instal·lació local, per tant amb l'ús de prefixos. En cas contrari, feu una instal·lació en tot el sistema com superusuari.
+
 **`sphinxbase`**
 ```
 ./autogen.sh --prefix=~/sphinx/local
