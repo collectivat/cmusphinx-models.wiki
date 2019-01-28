@@ -23,3 +23,8 @@ You can see in the table how complete the wiki is for each language:
 | Catalan | 100% |
 | Spanish | 0% |
 
+The preparation of this wiki page was supported by the [Culture Department](http://cultura.gencat.cat/) of the Catalan autonomous government.
+
+La preparació d'aquest viqui va ser possible amb el suport del [Departament de Cultura](http://cultura.gencat.cat/) de la Generalitat.
+
+<img src="/img/logo_generalitat.png" width="400"/>
