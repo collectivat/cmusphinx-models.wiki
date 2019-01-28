@@ -27,4 +27,4 @@ The preparation of this wiki page was supported by the [Culture Department](http
 
 La preparació d'aquest viqui va ser possible amb el suport del [Departament de Cultura](http://cultura.gencat.cat/) de la Generalitat.
 
-<img src="/img/logo_generalitat.png" width="400"/>
+![](https://github.com/collectivat/cmusphinx-models/blob/master/img/logo_generalitat.png)
